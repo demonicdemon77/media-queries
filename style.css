@@ -1,0 +1,152 @@
+/* Normal desktop styling */
+
+body {
+    background-color: #e8f1ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+
+header {
+    background-color: #003566;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+
+nav {
+    background-color: #ffc300;
+    padding: 15px;
+    text-align: center;
+}
+
+
+nav a {
+    margin: 20px;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+
+article {
+    background-color: white;
+    padding: 20px;
+    flex: 3;
+
+    border-radius: 15px;
+    box-shadow: 0px 5px 10px gray;
+}
+
+
+aside {
+    background-color: #90e0ef;
+    padding: 20px;
+    flex: 1;
+
+    border-radius: 15px;
+    box-shadow: 0px 5px 10px gray;
+}
+
+
+footer {
+    background-color: #003566;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+/* MEDIA QUERY #1 */
+/* Screens 940px and smaller */
+
+@media screen and (max-width: 940px) {
+
+    body {
+        background-color: #fff3b0;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+}
+
+
+
+/* MEDIA QUERY #2 */
+/* Between 400px and 600px */
+
+@media screen and (min-width: 400px) and (max-width: 600px) {
+
+    body {
+        background-color: #ffd6e0;
+    }
+
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+
+    article, aside {
+        padding: 15px;
+    }
+
+
+    header h1 {
+        font-size: 24px;
+    }
+
+}
+
+
+
+/* MEDIA QUERY #3 */
+/* PRINT VERSION */
+
+@media print {
+
+    body {
+        background-color: white;
+        color: black;
+    }
+
+
+    nav {
+        display: none;
+    }
+
+
+    aside {
+        display: none;
+    }
+
+
+    header {
+        background-color: white;
+        color: black;
+    }
+
+
+    footer {
+        background-color: white;
+        color: black;
+    }
+
+
+}
